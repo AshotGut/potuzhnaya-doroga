@@ -1,1 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Потужная дорога — тренажёр ПДД РФ</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>ПОТУЖНАЯ ДОРОГА</h1>
+      <p class="subtitle">
+        Мобильное Android-приложение на Kotlin для разбора дорожных ситуаций с юмором
+        и подготовки к теоретическим вопросам экзамена ГАИ.
+      </p>
+      <div class="badges">
+        <span class="badge">Android / Kotlin</span>
+        <span class="badge">3 дорожных сценария</span>
+        <span class="badge">100 вопросов ГАИ</span>
+        <span class="badge">SharedPreferences</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>Игровые сценарии</h2>
+      <div class="grid">
+        <article class="card">
+          <img
+            id="grandmaPreview"
+            class="sprite"
+            src="img/grandma_normal.png"
+            alt="Бабушка на зебре"
+          />
+          <h3>1. Бабушка на зебре</h3>
+          <p>
+            Пешеход у перехода: нужно снизить скорость и уступить дорогу по п. 14.1 ПДД РФ.
+            Нажми на кнопку ниже, чтобы переключить кадры спрайта из игры.
+          </p>
+          <button id="btnToggleGrandma" class="action-btn" type="button">
+            Сменить эмоцию бабушки
+          </button>
+        </article>
+
+        <article class="card">
+          <img class="sprite" src="img/enemy_car.png" alt="Встречный лихач" />
+          <h3>2. Встречный лихач</h3>
+          <p>
+            Регулируемый перекрёсток со светофором и двухполосной разметкой: при выезде машины
+            с бокового направления нужно тормозить в своей полосе (п. 10.1 ПДД РФ).
+          </p>
+        </article>
+
+        <article class="card">
+          <img class="sprite" src="img/courier_bike.png" alt="Сверхзвуковой курьер" />
+          <h3>3. Сверхзвуковой курьер</h3>
+          <p>
+            Выезд с прилегающей территории: требуется остановиться и уступить велосипедисту
+            (п. 8.3 ПДД РФ) и контролировать задний ход (п. 8.12 ПДД РФ).
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Что реализовано в приложении</h2>
+      <div class="player-row">
+        <img class="car-sprite" src="img/car_0.png" alt="Автомобиль игрока" />
+        <ul>
+          <li>Четыре варианта ответа одинакового цвета (<code>#444BB8</code>) в каждом сценарии и разовое начисление +100 очков потужности за первое прохождение уровня.</li>
+          <li>Режим «Симулятор экзамена ГАИ» на 100 неповторяющихся вопросов, разбитый на 10 этапов по 10 вопросов (+50 очков за этап и 3 ежедневные попытки).</li>
+          <li>Титулы игрока, гараж, настройки звука и вибрации, сброс прогресса и фиксированная вертикальная ориентация экрана.</li>
+          <li>Локальное хранение прогресса через <code>GameStorage</code> на базе <code>SharedPreferences</code>.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="disclaimer">
+      <h2>ДИСКЛЕЙМЕР</h2>
+      <p>
+        Настоящее приложение создано исключительно в развлекательных и образовательных целях.
+        Все персонажи, события, диалоги, ситуации, названия и изображения являются вымышленными,
+        а любые совпадения с реальными людьми, организациями или событиями — случайны.
+      </p>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
 
